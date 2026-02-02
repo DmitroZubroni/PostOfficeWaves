@@ -1,0 +1,17 @@
+body {
+  background: #8a4efc;
+  color: #fff;
+  width: 100%;
+  height: 100%;
+}
+
+.container {
+  width: auto;
+  height: auto;
+  color: white;
+  background: #a442e6;
+  margin: 10px;
+  padding: 10px;
+  text-align: center;
+  border-radius: 15px;
+}
